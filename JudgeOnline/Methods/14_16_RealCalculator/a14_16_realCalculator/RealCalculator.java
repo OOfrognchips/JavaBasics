@@ -40,7 +40,7 @@ public class RealCalculator {
     }
 
     public static void main(String[] arguments) {
-	RealCalculator program = new RealCalculator();
+        RealCalculator program = new RealCalculator();
 
         Scanner input = new Scanner(System.in);
 
